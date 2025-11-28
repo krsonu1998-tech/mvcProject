@@ -19,7 +19,7 @@ namespace MVC.Models
         // Store a password hash (and salt) instead.
         [Required]
         public string Password { get; set; }
-
+     
         // Use an interface type and initialize the collection to avoid null refs.
         public virtual ICollection<Order> Orders { get; set; } = new HashSet<Order>();
     }
